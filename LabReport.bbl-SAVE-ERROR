@@ -1,0 +1,1086 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global}
+    \entry{bioBuckets}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=65509067ae6de14958e44d9809ccafc5}{%
+           family={Bader},
+           familyi={B\bibinitperiod},
+           given={Hermann},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2ea0c8c94fa11695cf87e85f82bc486f}{%
+           family={Morgan},
+           familyi={M\bibinitperiod},
+           given={H.E.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9b6cc5a368846e844f1d2d85ef5891bd}
+      \strng{fullhash}{9b6cc5a368846e844f1d2d85ef5891bd}
+      \strng{bibnamehash}{9b6cc5a368846e844f1d2d85ef5891bd}
+      \strng{authorbibnamehash}{9b6cc5a368846e844f1d2d85ef5891bd}
+      \strng{authornamehash}{9b6cc5a368846e844f1d2d85ef5891bd}
+      \strng{authorfullhash}{9b6cc5a368846e844f1d2d85ef5891bd}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Previous methods for the separation of phosphatides using silicic acid chromatography have been modified. A continuous concave-upward gradient of methanol in chloroform has been employed. The separation was highly, reproducible with respect to quantity and distribution of lipid phosphorus and was free of factitious secondary peaks.}
+      \field{issn}{0006-3002}
+      \field{journaltitle}{Biochimica et Biophysica Acta}
+      \field{number}{1}
+      \field{title}{Gradient elution of phosphatides from silicic acid column}
+      \field{volume}{57}
+      \field{year}{1962}
+      \field{pages}{562\bibrangedash 568}
+      \range{pages}{7}
+      \verb{doi}
+      \verb https://doi.org/10.1016/0006-3002(62)91164-2
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/0006300262911642
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/0006300262911642
+      \endverb
+    \endentry
+    \entry{shadowgraph}{incollection}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=25bd0ae0a4e1951dcca3a5f88d229c0e}{%
+           family={Braeuer},
+           familyi={B\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=25bd0ae0a4e1951dcca3a5f88d229c0e}{%
+           family={Braeuer},
+           familyi={B\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{25bd0ae0a4e1951dcca3a5f88d229c0e}
+      \strng{fullhash}{25bd0ae0a4e1951dcca3a5f88d229c0e}
+      \strng{bibnamehash}{25bd0ae0a4e1951dcca3a5f88d229c0e}
+      \strng{authorbibnamehash}{25bd0ae0a4e1951dcca3a5f88d229c0e}
+      \strng{authornamehash}{25bd0ae0a4e1951dcca3a5f88d229c0e}
+      \strng{authorfullhash}{25bd0ae0a4e1951dcca3a5f88d229c0e}
+      \strng{editorbibnamehash}{25bd0ae0a4e1951dcca3a5f88d229c0e}
+      \strng{editornamehash}{25bd0ae0a4e1951dcca3a5f88d229c0e}
+      \strng{editorfullhash}{25bd0ae0a4e1951dcca3a5f88d229c0e}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The shadowgraph technique as well as the schlieren technique both rely on the refraction of light rays when they pass a medium which features gradients of the index of refraction. In this context Sections 2.3.1 and 2.3.2 provide the fundamentals for both techniques and already described how light rays are refracted when they pass an interface between two fluids of different index of refraction. It is also described briefly that light rays are deflected from their original path when they pass locations featuring a gradient of the index of refraction pointing to a direction other than the original direction of propagation of the light rays. In the following section first a more detailed description about the refraction of light rays at a schliere is provided. In Section 2.3.2 one also can find in Figure 2.24 a first shadowgram, which I acquired using a pocket lamp as light source and detecting the shadowgram with the camera of my mobile phone. To this effect I point out in the following subsection the simplicity of a shadowgraph experimental set-up. Section 2.3.3 will make clear that schlieren techniques are more complex than shadowgraph techniques, require much more efforts with respect to the alignment of the optical path and many more optical components. Though I hope to have made clear the differences between shadowgraph and schlieren techniques in their respective subsections already, I underline them again by comparing both techniques in a separate subsection. I avoid providing information about how the composition, the density or the temperature of a fluid can be computed from its index of refraction. One can find these descriptions in text books [1–3] on shadowgraph or schlieren techniques, but not for high pressures. At high pressure the correlations between composition, temperature and density are more complex and mostly unknown. Therefore the use of shadowgraph and schlieren techniques here is described solely for qualitative analysis. Quantitative analysis would depend on a detailed knowledge of the aforementioned correlations.}
+      \field{booktitle}{In situ Spectroscopic Techniques at High Pressure}
+      \field{issn}{2212-0505}
+      \field{series}{Supercritical Fluid Science and Technology}
+      \field{title}{Chapter 4 - Shadowgraph and Schlieren Techniques}
+      \field{volume}{7}
+      \field{year}{2015}
+      \field{pages}{283\bibrangedash 312}
+      \range{pages}{30}
+      \verb{doi}
+      \verb https://doi.org/10.1016/B978-0-444-63422-1.00004-3
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/B9780444634221000043
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/B9780444634221000043
+      \endverb
+      \keyw{refraction,schliere,index of refraction,shadowgraph technique,shadowgram,schlieren technique,high-pressure sprays,levitated drop,sessile drop,pendant drop,aerogel drying,microfluidics,micro capillaries}
+    \endentry
+    \entry{antarcticPeninsula}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=c94930e8164c833f74a23621464efa59}{%
+           family={Cook},
+           familyi={C\bibinitperiod},
+           given={A.J.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f0a0102280833de1a09fdfb33b0efa86}{%
+           family={Vaughan},
+           familyi={V\bibinitperiod},
+           given={D.G.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7f915524ff83ae6b0717774032f805f7}{%
+           family={Luckman},
+           familyi={L\bibinitperiod},
+           given={A.J.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb2c17cf73cb1d250132ff9d81f69d7c}{%
+           family={Murray},
+           familyi={M\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2ccce8b914731794c1cf5084d3301560}
+      \strng{fullhash}{0eef1edab92cbd3d8e8a249f1ff1acbb}
+      \strng{bibnamehash}{2ccce8b914731794c1cf5084d3301560}
+      \strng{authorbibnamehash}{2ccce8b914731794c1cf5084d3301560}
+      \strng{authornamehash}{2ccce8b914731794c1cf5084d3301560}
+      \strng{authorfullhash}{0eef1edab92cbd3d8e8a249f1ff1acbb}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Antarctic Science}
+      \field{number}{6}
+      \field{title}{A new Antarctic Peninsula glacier basin inventory and observed area changes since the 1940s}
+      \field{volume}{26}
+      \field{year}{2014}
+      \field{pages}{614\bibrangedash 624}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1017/S0954102014000200
+      \endverb
+    \endentry
+    \entry{labManual}{manual}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0e4d002dc61129ddcd404df2c12c4d2d}{%
+           family={Dalziel},
+           familyi={D\bibinitperiod},
+           given={Stuart\bibnamedelima B.},
+           giveni={S\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{3}{%
+        {Department of Applied Mathematics}%
+        {Theoretical Physics}%
+        {Department of Earth Sciences}%
+      }
+      \strng{namehash}{0e4d002dc61129ddcd404df2c12c4d2d}
+      \strng{fullhash}{0e4d002dc61129ddcd404df2c12c4d2d}
+      \strng{bibnamehash}{0e4d002dc61129ddcd404df2c12c4d2d}
+      \strng{authorbibnamehash}{0e4d002dc61129ddcd404df2c12c4d2d}
+      \strng{authornamehash}{0e4d002dc61129ddcd404df2c12c4d2d}
+      \strng{authorfullhash}{0e4d002dc61129ddcd404df2c12c4d2d}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Laboratory Notes: MPhil/Part III in Quantitative Climate and Environmental Sciences}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.climate.cam.ac.uk/education/teaching-materials
+      \endverb
+      \verb{url}
+      \verb https://www.climate.cam.ac.uk/education/teaching-materials
+      \endverb
+    \endentry
+    \entry{eastAntarctica}{article}{}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=b85c5407a1929749548383c9206eab35}{%
+           family={D{ø}mgaard},
+           familyi={D\bibinitperiod},
+           given={Mads},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c84fe8d5516f38fd6a31a3a14ef8ab62}{%
+           family={Schomacker},
+           familyi={S\bibinitperiod},
+           given={Anders},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5d74ff859a0dbcd0052ad839ddfe6825}{%
+           family={Isaksson},
+           familyi={I\bibinitperiod},
+           given={Elisabeth},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e29dcc43d5dca12e238339d8ee6e80a3}{%
+           family={Millan},
+           familyi={M\bibinitperiod},
+           given={Romain},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=88dc5362c8bf2983ed928e16078dcd06}{%
+           family={Huiban},
+           familyi={H\bibinitperiod},
+           given={Flora},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7c716e23ff1edc9d7d9c0d5f4df010e1}{%
+           family={Dehecq},
+           familyi={D\bibinitperiod},
+           given={Amaury},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=97fe770f9266c42c36884a3adbe64065}{%
+           family={Fleischer},
+           familyi={F\bibinitperiod},
+           given={Amanda},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6b857c8aea6882c60a48ed489d93791c}{%
+           family={Moholdt},
+           familyi={M\bibinitperiod},
+           given={Geir},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d664ca0992010ecd202e08631a4bf6fd}{%
+           family={Andersen},
+           familyi={A\bibinitperiod},
+           given={Jonas\bibnamedelima K.},
+           giveni={J\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ba1baadc191a90b3ffa0fd8abb6d3468}{%
+           family={Bj{ø}rk},
+           familyi={B\bibinitperiod},
+           given={Anders\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{48ccd8cae538f69409792228a3fe02f0}
+      \strng{fullhash}{925105c7bef736feb80d7521dde4b94a}
+      \strng{bibnamehash}{48ccd8cae538f69409792228a3fe02f0}
+      \strng{authorbibnamehash}{48ccd8cae538f69409792228a3fe02f0}
+      \strng{authornamehash}{48ccd8cae538f69409792228a3fe02f0}
+      \strng{authorfullhash}{925105c7bef736feb80d7521dde4b94a}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{During the last few decades, several sectors in Antarctica have transitioned from glacial mass balance equilibrium to mass loss. In order to determine if recent trends exceed the scale of natural variability, long-term observations are vital. Here we explore the earliest, large-scale, aerial image archive of Antarctica to provide a unique record of 21 outlet glaciers along the coastline of East Antarctica since the 1930s. In Lützow-Holm Bay, our results reveal constant ice surface elevations since the 1930s, and indications of a weakening of local land-fast sea-ice conditions. Along the coastline of Kemp and Mac Robertson, and Ingrid Christensen Coast, we observe a long-term moderate thickening of the glaciers since 1937 and 1960 with periodic thinning and decadal variability. In all regions, the long-term changes in ice thickness correspond with the trends in snowfall since 1940. Our results demonstrate that the stability and growth in ice elevations observed in terrestrial basins over the past few decades are part of a trend spanning at least a century, and highlight the importance of understanding long-term changes when interpreting current dynamics.}
+      \field{issn}{2041-1723}
+      \field{journaltitle}{Nature Communications}
+      \field{month}{5}
+      \field{number}{1}
+      \field{title}{Early aerial expedition photos reveal 85 years of glacier growth and stability in East Antarctica}
+      \field{volume}{15}
+      \field{year}{2024}
+      \field{pages}{4466}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s41467-024-48886-x
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1038/s41467-024-48886-x
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1038/s41467-024-48886-x
+      \endverb
+    \endentry
+    \entry{sponge}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=6dd64d6cf992c44c4ca810bc6111f0b1}{%
+           family={Economidou},
+           familyi={E\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3af94c5d5c0e052a576d8a07f0a44ba9}{%
+           family={Hunt},
+           familyi={H\bibinitperiod},
+           given={G.\bibnamedelimi R.},
+           giveni={G\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{81324520276c257777d79c1008317bb5}
+      \strng{fullhash}{81324520276c257777d79c1008317bb5}
+      \strng{bibnamehash}{81324520276c257777d79c1008317bb5}
+      \strng{authorbibnamehash}{81324520276c257777d79c1008317bb5}
+      \strng{authornamehash}{81324520276c257777d79c1008317bb5}
+      \strng{authorfullhash}{81324520276c257777d79c1008317bb5}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We present an alternative method of producing density stratifications in the laboratory based on the `double-tank' method proposed by Oster (Sci Am 213:70--76, 1965). We refer to Oster's method as the `forced-drain' approach, as the volume flow rates between connecting tanks are controlled by mechanical pumps. We first determine the range of density profiles that may be established with the forced-drain approach other than the linear stratification predicted by Oster. The dimensionless density stratification is expressed analytically as a function of three ratios: the volume flow rate ratio n, the ratio of the initial liquid volumes $\lambda$ and the ratio of the initial densities $\psi$. We then propose a method which does not require pumps to control the volume flow rates but instead allows the connecting tanks to drain freely under gravity. This is referred to as the `free-drain' approach. We derive an expression for the density stratification produced and compare our predictions with saline stratifications established in the laboratory using the `free-drain' extension of Oster's method. To assist in the practical application of our results we plot the region of parameter space that yield concave/convex or linear density profiles for both forced-drain and free-drain approaches. The free-drain approach allows the experimentalist to produce a broad range of density profiles by varying the initial liquid depths, cross-sectional and drain opening areas of the tanks. One advantage over the original Oster approach is that density profiles with an inflexion point can now be established.}
+      \field{issn}{1432-1114}
+      \field{journaltitle}{Experiments in Fluids}
+      \field{month}{3}
+      \field{number}{3}
+      \field{title}{Density stratified environments: the double-tank method}
+      \field{volume}{46}
+      \field{year}{2009}
+      \field{pages}{453\bibrangedash 466}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1007/s00348-008-0571-8
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/s00348-008-0571-8
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/s00348-008-0571-8
+      \endverb
+    \endentry
+    \entry{gibbs}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cdb2fbfb9d93918d31f8e0ed2dc8e84b}{%
+           family={Feistel},
+           familyi={F\bibinitperiod},
+           given={Rainer},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cdb2fbfb9d93918d31f8e0ed2dc8e84b}
+      \strng{fullhash}{cdb2fbfb9d93918d31f8e0ed2dc8e84b}
+      \strng{bibnamehash}{cdb2fbfb9d93918d31f8e0ed2dc8e84b}
+      \strng{authorbibnamehash}{cdb2fbfb9d93918d31f8e0ed2dc8e84b}
+      \strng{authornamehash}{cdb2fbfb9d93918d31f8e0ed2dc8e84b}
+      \strng{authorfullhash}{cdb2fbfb9d93918d31f8e0ed2dc8e84b}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0967-0637}
+      \field{journaltitle}{Deep Sea Research Part I: Oceanographic Research Papers}
+      \field{number}{12}
+      \field{title}{A Gibbs function for seawater thermodynamics for -6 to 80C and salinity up to 120gkg-1}
+      \field{volume}{55}
+      \field{year}{2008}
+      \field{pages}{1639\bibrangedash 1671}
+      \range{pages}{33}
+      \verb{doi}
+      \verb https://doi.org/10.1016/j.dsr.2008.07.004
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0967063708001489
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0967063708001489
+      \endverb
+    \endentry
+    \entry{fortuin}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9c4e70fc1275a92dc7ef41ae32002970}{%
+           family={Fortuin},
+           familyi={F\bibinitperiod},
+           given={J.\bibnamedelimi M.\bibnamedelimi H.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9c4e70fc1275a92dc7ef41ae32002970}
+      \strng{fullhash}{9c4e70fc1275a92dc7ef41ae32002970}
+      \strng{bibnamehash}{9c4e70fc1275a92dc7ef41ae32002970}
+      \strng{authorbibnamehash}{9c4e70fc1275a92dc7ef41ae32002970}
+      \strng{authornamehash}{9c4e70fc1275a92dc7ef41ae32002970}
+      \strng{authorfullhash}{9c4e70fc1275a92dc7ef41ae32002970}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Polymer Science}
+      \field{number}{144}
+      \field{title}{Theory and application of two supplementary methods of constructing density gradient columns}
+      \field{volume}{44}
+      \field{year}{1960}
+      \field{pages}{505\bibrangedash 515}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1002/pol.1960.1204414421
+      \endverb
+    \endentry
+    \entry{HANNA}{manual}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4df29d267adbb12efa1b14e063879177}{%
+           family={Hanna},
+           familyi={H\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Hanna Instruments}%
+      }
+      \strng{namehash}{4df29d267adbb12efa1b14e063879177}
+      \strng{fullhash}{4df29d267adbb12efa1b14e063879177}
+      \strng{bibnamehash}{4df29d267adbb12efa1b14e063879177}
+      \strng{authorbibnamehash}{4df29d267adbb12efa1b14e063879177}
+      \strng{authornamehash}{4df29d267adbb12efa1b14e063879177}
+      \strng{authorfullhash}{4df29d267adbb12efa1b14e063879177}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{HI 96801, Refractometer for Sucrose Measurements Instruction Manual}
+      \field{year}{2017}
+      \verb{urlraw}
+      \verb https://www.hannainst.com/hubfs/product-manuals/MAN96801_04_17.pdf?hsLang=en
+      \endverb
+      \verb{url}
+      \verb https://www.hannainst.com/hubfs/product-manuals/MAN96801_04_17.pdf?hsLang=en
+      \endverb
+    \endentry
+    \entry{oldExperiment}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=4812c62db1b623a9bb9c4d7c645a4dce}{%
+           family={Huppert},
+           familyi={H\bibinitperiod},
+           given={Herbert\bibnamedelima E.},
+           giveni={H\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3cced3d9e441d26f52c53f772389ac19}{%
+           family={Turner},
+           familyi={T\bibinitperiod},
+           given={J.\bibnamedelimi Stewart},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{48751dd912aaaa102b4a77c5029c0353}
+      \strng{fullhash}{48751dd912aaaa102b4a77c5029c0353}
+      \strng{bibnamehash}{48751dd912aaaa102b4a77c5029c0353}
+      \strng{authorbibnamehash}{48751dd912aaaa102b4a77c5029c0353}
+      \strng{authornamehash}{48751dd912aaaa102b4a77c5029c0353}
+      \strng{authorfullhash}{48751dd912aaaa102b4a77c5029c0353}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Fluid Mechanics}
+      \field{number}{2}
+      \field{title}{Ice blocks melting into a salinity gradient}
+      \field{volume}{100}
+      \field{year}{1980}
+      \field{pages}{367\bibrangedash 384}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1017/S0022112080001206
+      \endverb
+    \endentry
+    \entry{IPCC}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=676f7b9b8e5bb30500c01e2385e59174}{%
+           family={IPCC},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{3}{%
+        {Contribution of Working Groups I, II}%
+        {III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change [Core Writing Team, H. Lee}%
+        {J. Romero (eds.)]. IPCC, Geneva, Switzerland}%
+      }
+      \strng{namehash}{676f7b9b8e5bb30500c01e2385e59174}
+      \strng{fullhash}{676f7b9b8e5bb30500c01e2385e59174}
+      \strng{bibnamehash}{676f7b9b8e5bb30500c01e2385e59174}
+      \strng{authorbibnamehash}{676f7b9b8e5bb30500c01e2385e59174}
+      \strng{authornamehash}{676f7b9b8e5bb30500c01e2385e59174}
+      \strng{authorfullhash}{676f7b9b8e5bb30500c01e2385e59174}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Climate Change 2023: Synthesis Report.}
+      \field{year}{2023}
+      \field{pages}{35\bibrangedash 115}
+      \range{pages}{81}
+      \verb{doi}
+      \verb 10.59327/IPCC/AR6-9789291691647.
+      \endverb
+      \verb{urlraw}
+      \verb https://www.ipcc.ch/report/ar6/syr/
+      \endverb
+      \verb{url}
+      \verb https://www.ipcc.ch/report/ar6/syr/
+      \endverb
+    \endentry
+    \entry{newExperiment}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=61cae0d69efab80a86e0446e04b6ef3d}{%
+           family={Kerr},
+           familyi={K\bibinitperiod},
+           given={Ross\bibnamedelima C.},
+           giveni={R\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=54afa24e0bc5e0b6747d584c86ed62dd}{%
+           family={McConnochie},
+           familyi={M\bibinitperiod},
+           given={Craig\bibnamedelima D.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0de221b27281b63fff351e980bbf27a1}
+      \strng{fullhash}{0de221b27281b63fff351e980bbf27a1}
+      \strng{bibnamehash}{0de221b27281b63fff351e980bbf27a1}
+      \strng{authorbibnamehash}{0de221b27281b63fff351e980bbf27a1}
+      \strng{authornamehash}{0de221b27281b63fff351e980bbf27a1}
+      \strng{authorfullhash}{0de221b27281b63fff351e980bbf27a1}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Fluid Mechanics}
+      \field{title}{Dissolution of a vertical solid surface by turbulent compositional convection}
+      \field{volume}{765}
+      \field{year}{2015}
+      \field{pages}{211\bibrangedash 228}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1017/jfm.2014.722
+      \endverb
+    \endentry
+    \entry{greenlandAblate}{article}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=95356b3b5ce48d50286c5de2b8bdda1d}{%
+           family={Kochtitzky},
+           familyi={K\bibinitperiod},
+           given={William},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09eecb733b9cd7ee163be9ec2f566878}{%
+           family={Copland},
+           familyi={C\bibinitperiod},
+           given={Luke},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=02c7b0a787a41243cd679a761a73207a}{%
+           family={King},
+           familyi={K\bibinitperiod},
+           given={Michalea},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31b10dfe89d8977f01cd04d813c69109}{%
+           family={Hugonnet},
+           familyi={H\bibinitperiod},
+           given={Romain},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=527f08e216003f4ff6ebb64b3463f3d2}{%
+           family={Jiskoot},
+           familyi={J\bibinitperiod},
+           given={Hester},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4d2861f99aca676d0d0962306cb72598}{%
+           family={Morlighem},
+           familyi={M\bibinitperiod},
+           given={Mathieu},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e29dcc43d5dca12e238339d8ee6e80a3}{%
+           family={Millan},
+           familyi={M\bibinitperiod},
+           given={Romain},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dea930e9147eaa3053ece2d034111e06}{%
+           family={Khan},
+           familyi={K\bibinitperiod},
+           given={Shfaqat\bibnamedelima Abbas},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b71e35966e6ba47ef131afbc9f588175}{%
+           family={Noël},
+           familyi={N\bibinitperiod},
+           given={Brice},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4e91ff0a8bfa830f5bc2485c5aa6d8dc}
+      \strng{fullhash}{bcfebc532eb5bb2c9b045a8ced7b413e}
+      \strng{bibnamehash}{4e91ff0a8bfa830f5bc2485c5aa6d8dc}
+      \strng{authorbibnamehash}{4e91ff0a8bfa830f5bc2485c5aa6d8dc}
+      \strng{authornamehash}{4e91ff0a8bfa830f5bc2485c5aa6d8dc}
+      \strng{authorfullhash}{bcfebc532eb5bb2c9b045a8ced7b413e}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Abstract In Greenland, 87\% of the glacierized area terminates in the ocean, but mass lost at the ice-ocean interface, or frontal ablation, has not yet been fully quantified. Using measurements and models we calculate frontal ablation of Greenland's 213 outlet and 537 peripheral glaciers and find a total frontal ablation of 481.8 ± 24.0 for 2000–2010 and 510.2 ± 18.6 Gt a−1 for 2010–2020. Ice discharge accounted for ∼90\% of frontal ablation during both periods, while mass loss due to terminus retreat comprised the remainder. Only 16 glaciers were responsible for the majority (>50\%) of frontal ablation from 2010 to 2020. These estimates, along with the climatic-basal balance, allow for a more complete accounting of Greenland Ice Sheet and peripheral glacier mass balance. In total, Greenland accounted for ∼90\% of Northern Hemisphere frontal ablation for 2000–2010 and 2010–2020.}
+      \field{journaltitle}{Geophysical Research Letters}
+      \field{note}{e2023GL104095 2023GL104095}
+      \field{number}{17}
+      \field{title}{Closing Greenland's Mass Balance: Frontal Ablation of Every Greenlandic Glacier From 2000 to 2020}
+      \field{volume}{50}
+      \field{year}{2023}
+      \field{pages}{e2023GL104095}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb https://doi.org/10.1029/2023GL104095
+      \endverb
+      \verb{eprint}
+      \verb https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2023GL104095
+      \endverb
+      \verb{urlraw}
+      \verb https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2023GL104095
+      \endverb
+      \verb{url}
+      \verb https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2023GL104095
+      \endverb
+      \keyw{glaciology,remote sensing,frontal ablation,glacier mass loss,cryosphere,calving}
+    \endentry
+    \entry{meltToCalve}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=fb8bee3c4fa68f86fad2c1c6daa46faf}{%
+           family={Ma},
+           familyi={M\bibinitperiod},
+           given={Yue},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b4b68cf4c1e964357ebf2c07f0fcca82}{%
+           family={Bassis},
+           familyi={B\bibinitperiod},
+           given={Jeremy\bibnamedelima N.},
+           giveni={J\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6e29c31cf227d096be8bbcf690855442}
+      \strng{fullhash}{6e29c31cf227d096be8bbcf690855442}
+      \strng{bibnamehash}{6e29c31cf227d096be8bbcf690855442}
+      \strng{authorbibnamehash}{6e29c31cf227d096be8bbcf690855442}
+      \strng{authornamehash}{6e29c31cf227d096be8bbcf690855442}
+      \strng{authorfullhash}{6e29c31cf227d096be8bbcf690855442}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Submarine melting and iceberg calving are two important processes that control mass loss from the terminus of tidewater glaciers. There have been significant efforts to quantify the effect of submarine melting on glacier calving, but controversy remains with conflicting studies indicating submarine melting can increase, decrease, or has minimal effect on calving. Here we show using a two-dimensional full Stokes finite element model that submarine melt can alter the state of stress near the terminus and the changes in stress exert a first-order control on the calving regime of marine terminating glaciers. The model calculates both the largest principal and maximum shear stresses and then maps out where tensile and shear failure occur for a range of melt rates and vertical melt profiles. We find that submarine melt initially promotes full thickness calving events. However, as the melt rate further increases, an overhang begins to form and resulting compressive stresses suppress full thickness calving. These results are relatively insensitive to basal friction. Moreover, our results suggest that submarine melting can both increase and decrease calving rates with the magnitude and sign of the effect determined by the shape of the melt profile and the relative magnitude of average melt rate. Despite the fact that calving is suppressed in some circumstances, the addition of submarine melt almost always increases the total mass loss. Overall, we find that relatively small amounts of submarine melt can destabilize glaciers, but calving and frontal ablation are increasingly controlled by submarine melt as it continues to increase.}
+      \field{journaltitle}{Journal of Geophysical Research: Earth Surface}
+      \field{number}{2}
+      \field{title}{The Effect of Submarine Melting on Calving From Marine Terminating Glaciers}
+      \field{volume}{124}
+      \field{year}{2019}
+      \field{pages}{334\bibrangedash 346}
+      \range{pages}{13}
+      \verb{doi}
+      \verb https://doi.org/10.1029/2018JF004820
+      \endverb
+      \verb{eprint}
+      \verb https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2018JF004820
+      \endverb
+      \verb{urlraw}
+      \verb https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2018JF004820
+      \endverb
+      \verb{url}
+      \verb https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2018JF004820
+      \endverb
+      \keyw{calving,submarine melting,model,glacier dynamics,iceberg,climate}
+    \endentry
+    \entry{frontMeltCalve}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=4040d411aeed9fd3fde3d1b88fab4bd5}{%
+           family={O'Leary},
+           familyi={O\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d00701ee7a60ea70f2b1748304b5d396}{%
+           family={Christoffersen},
+           familyi={C\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b5d6f3a3a314ff1a36ccac77b282aad9}
+      \strng{fullhash}{b5d6f3a3a314ff1a36ccac77b282aad9}
+      \strng{bibnamehash}{b5d6f3a3a314ff1a36ccac77b282aad9}
+      \strng{authorbibnamehash}{b5d6f3a3a314ff1a36ccac77b282aad9}
+      \strng{authornamehash}{b5d6f3a3a314ff1a36ccac77b282aad9}
+      \strng{authorfullhash}{b5d6f3a3a314ff1a36ccac77b282aad9}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Cryosphere}
+      \field{number}{1}
+      \field{title}{Calving on tidewater glaciers amplified by submarine frontal melting}
+      \field{volume}{7}
+      \field{year}{2013}
+      \field{pages}{119\bibrangedash 128}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.5194/tc-7-119-2013
+      \endverb
+      \verb{urlraw}
+      \verb https://tc.copernicus.org/articles/7/119/2013/
+      \endverb
+      \verb{url}
+      \verb https://tc.copernicus.org/articles/7/119/2013/
+      \endverb
+    \endentry
+    \entry{realDubBuck}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=370ead4d24fe24159d0b50e92270d781}{%
+           family={Oster},
+           familyi={O\bibinitperiod},
+           given={Gerald},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55b01ee2a24386a62769056da16ca597}{%
+           family={Yamamoto},
+           familyi={Y\bibinitperiod},
+           given={Masahide},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ec79c385a05079514861232b004d0a2d}
+      \strng{fullhash}{ec79c385a05079514861232b004d0a2d}
+      \strng{bibnamehash}{ec79c385a05079514861232b004d0a2d}
+      \strng{authorbibnamehash}{ec79c385a05079514861232b004d0a2d}
+      \strng{authornamehash}{ec79c385a05079514861232b004d0a2d}
+      \strng{authorfullhash}{ec79c385a05079514861232b004d0a2d}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Chemical Reviews}
+      \field{number}{3}
+      \field{title}{Density Gradient Techniques.}
+      \field{volume}{63}
+      \field{year}{1963}
+      \field{pages}{257\bibrangedash 268}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1021/cr60223a003
+      \endverb
+      \verb{eprint}
+      \verb https://doi.org/10.1021/cr60223a003
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1021/cr60223a003
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1021/cr60223a003
+      \endverb
+    \endentry
+    \entry{polynomial}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=fc4385e4743aaa460d4bb0972aa71bcb}{%
+           family={Roquet},
+           familyi={R\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=902f2e2bd54368443ae47bf8605e9f2a}{%
+           family={Madec},
+           familyi={M\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5f8bd1c991f4c6374d250eb9a14b2893}{%
+           family={McDougall},
+           familyi={M\bibinitperiod},
+           given={Trevor\bibnamedelima J.},
+           giveni={T\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7e91e44ef2b01292089fe85c40fcf626}{%
+           family={Barker},
+           familyi={B\bibinitperiod},
+           given={Paul\bibnamedelima M.},
+           giveni={P\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ccce9ab4a334fb5275ffaf0e2015ed6c}
+      \strng{fullhash}{faa29427d4c7946b80d3ddff8844965a}
+      \strng{bibnamehash}{ccce9ab4a334fb5275ffaf0e2015ed6c}
+      \strng{authorbibnamehash}{ccce9ab4a334fb5275ffaf0e2015ed6c}
+      \strng{authornamehash}{ccce9ab4a334fb5275ffaf0e2015ed6c}
+      \strng{authorfullhash}{faa29427d4c7946b80d3ddff8844965a}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1463-5003}
+      \field{journaltitle}{Ocean Modelling}
+      \field{title}{Accurate polynomial expressions for the density and specific volume of seawater using the TEOS-10 standard}
+      \field{volume}{90}
+      \field{year}{2015}
+      \field{pages}{29\bibrangedash 43}
+      \range{pages}{15}
+      \verb{doi}
+      \verb https://doi.org/10.1016/j.ocemod.2015.04.002
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S1463500315000566
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S1463500315000566
+      \endverb
+      \keyw{Physical oceanography,Equation of state,TEOS-10,Ocean thermodynamics,Ocean modelling,Seawater density}
+    \endentry
+    \entry{linear}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=cebcd87d485f76cbde98f06f5a11349b}{%
+           family={Sanderson},
+           familyi={S\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5531814be0bfa4d809cf5cce07f54b7e}{%
+           family={Dietrich},
+           familyi={D\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=63886d338001ca1765601e98989def4f}{%
+           family={Stilgoe},
+           familyi={S\bibinitperiod},
+           given={Neil},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bdb9848c940cdcfd5f51ccd5a9307d32}
+      \strng{fullhash}{bdb9848c940cdcfd5f51ccd5a9307d32}
+      \strng{bibnamehash}{bdb9848c940cdcfd5f51ccd5a9307d32}
+      \strng{authorbibnamehash}{bdb9848c940cdcfd5f51ccd5a9307d32}
+      \strng{authornamehash}{bdb9848c940cdcfd5f51ccd5a9307d32}
+      \strng{authorfullhash}{bdb9848c940cdcfd5f51ccd5a9307d32}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1369-9350}
+      \field{journaltitle}{Marine Models}
+      \field{number}{1}
+      \field{title}{A numerically effective calculation of sea water density}
+      \field{volume}{2}
+      \field{year}{2002}
+      \field{pages}{19\bibrangedash 34}
+      \range{pages}{16}
+      \verb{doi}
+      \verb https://doi.org/10.1016/S1369-9350(01)00002-5
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S1369935001000025
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S1369935001000025
+      \endverb
+      \keyw{Taylor series,Local density,UNESCO equation of state,Computational cost and accuracy,Matlab,Fortran 90,Fortran 77}
+    \endentry
+    \entry{underestimate}{article}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=d7c4bed875383e47d897bfe6fd3adff7}{%
+           family={Sutherland},
+           familyi={S\bibinitperiod},
+           given={D.\bibnamedelimi A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=432252f7d2bd056deec793be4c94bfd2}{%
+           family={Jackson},
+           familyi={J\bibinitperiod},
+           given={R.\bibnamedelimi H.},
+           giveni={R\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bb6bbe4190bf2f928c4187fc5614fd5c}{%
+           family={Kienholz},
+           familyi={K\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6dc6a89f6afdc8c9bbe7e56e3dae7db1}{%
+           family={Amundson},
+           familyi={A\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=619e68916686e80ba87c2a05cf57f762}{%
+           family={Dryer},
+           familyi={D\bibinitperiod},
+           given={W.\bibnamedelimi P.},
+           giveni={W\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b137923b698837046b5f37944a4e23f3}{%
+           family={Duncan},
+           familyi={D\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9c3cbdb939a7c331b9ba71c4d5c1736d}{%
+           family={Eidam},
+           familyi={E\bibinitperiod},
+           given={E.\bibnamedelimi F.},
+           giveni={E\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0bbe011d5c4b663f020869f6ffd98946}{%
+           family={Motyka},
+           familyi={M\bibinitperiod},
+           given={R.\bibnamedelimi J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4c5e552765ff7d8d142b9bdef3b1740a}{%
+           family={Nash},
+           familyi={N\bibinitperiod},
+           given={J.\bibnamedelimi D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{81a8a10223a825fda32a156bad842912}
+      \strng{fullhash}{851ef660cb9cb5ec804c7339f9301923}
+      \strng{bibnamehash}{81a8a10223a825fda32a156bad842912}
+      \strng{authorbibnamehash}{81a8a10223a825fda32a156bad842912}
+      \strng{authornamehash}{81a8a10223a825fda32a156bad842912}
+      \strng{authorfullhash}{851ef660cb9cb5ec804c7339f9301923}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{How fast does warm ocean water melt glaciers that terminate in the sea? That question is central to understanding how fast ice sheets may lose mass, and thus how fast sea level will rise, in response to global warming, but there are few data about the process. Sutherland et al. used repeat multibeam sonar surveys to observe an Alaskan subsurface tidewater glacier face to create a time series of its melting and calving patterns. They observed melt rates up to a hundred times larger than those predicted by theory, observations that compel us to reevaluate predictions of such ice loss. Science, this issue p. 369 Tidewater glaciers may have submarine melt rates that are much faster than expected. Ice loss from the world’s glaciers and ice sheets contributes to sea level rise, influences ocean circulation, and affects ecosystem productivity. Ongoing changes in glaciers and ice sheets are driven by submarine melting and iceberg calving from tidewater glacier margins. However, predictions of glacier change largely rest on unconstrained theory for submarine melting. Here, we use repeat multibeam sonar surveys to image a subsurface tidewater glacier face and document a time-variable, three-dimensional geometry linked to melting and calving patterns. Submarine melt rates are high across the entire ice face over both seasons surveyed and increase from spring to summer. The observed melt rates are up to two orders of magnitude greater than predicted by theory, challenging current simulations of ice loss from tidewater glaciers.}
+      \field{journaltitle}{Science}
+      \field{number}{6451}
+      \field{title}{Direct observations of submarine melt and subsurface geometry at a tidewater glacier}
+      \field{volume}{365}
+      \field{year}{2019}
+      \field{pages}{369\bibrangedash 374}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1126/science.aax3528
+      \endverb
+      \verb{eprint}
+      \verb https://www.science.org/doi/pdf/10.1126/science.aax3528
+      \endverb
+      \verb{urlraw}
+      \verb https://www.science.org/doi/abs/10.1126/science.aax3528
+      \endverb
+      \verb{url}
+      \verb https://www.science.org/doi/abs/10.1126/science.aax3528
+      \endverb
+    \endentry
+    \entry{TEOS10}{manual}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3cc1874a46cb6a2d671050ab47489264}{%
+           family={TEOS-10},
+           familyi={T\bibinithyphendelim 1\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {IOC, SCOR}%
+        {IAPSO}%
+      }
+      \list{publisher}{2}{%
+        {Intergovernmental Oceanographic Commission, Manuals}%
+        {Guides No. 56, UNESCO}%
+      }
+      \strng{namehash}{3cc1874a46cb6a2d671050ab47489264}
+      \strng{fullhash}{3cc1874a46cb6a2d671050ab47489264}
+      \strng{bibnamehash}{3cc1874a46cb6a2d671050ab47489264}
+      \strng{authorbibnamehash}{3cc1874a46cb6a2d671050ab47489264}
+      \strng{authornamehash}{3cc1874a46cb6a2d671050ab47489264}
+      \strng{authorfullhash}{3cc1874a46cb6a2d671050ab47489264}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The International Thermodynamic Equation Of Seawater - 2010: Calculation and Use of Thermodynamic Properties}
+      \field{year}{2010}
+      \verb{urlraw}
+      \verb https://www.teos-10.org/pubs/TEOS-10_Manual.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.teos-10.org/pubs/TEOS-10_Manual.pdf
+      \endverb
+    \endentry
+    \entry{modernSims}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=c4f0c9678fb69ebf79ff4210b385eee5}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Rui},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1837da3736bd24ab81b7e5665fba98dc}{%
+           family={Howland},
+           familyi={H\bibinitperiod},
+           given={Christopher\bibnamedelima J.},
+           giveni={C\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=15b32694ea770585962056da2eb9c7bb}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Hao-Ran},
+           giveni={H\bibinithyphendelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ba7ecce71f84907313df2946ead4a5d4}{%
+           family={Verzicco},
+           familyi={V\bibinitperiod},
+           given={Roberto},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7f4077e6776c4107eb373c848f18c724}{%
+           family={Lohse},
+           familyi={L\bibinitperiod},
+           given={Detlef},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8a8575fc1e238945e6be7814d7677611}
+      \strng{fullhash}{3d5b1598c62680484c5b2386b7b53024}
+      \strng{bibnamehash}{8a8575fc1e238945e6be7814d7677611}
+      \strng{authorbibnamehash}{8a8575fc1e238945e6be7814d7677611}
+      \strng{authornamehash}{8a8575fc1e238945e6be7814d7677611}
+      \strng{authorfullhash}{3d5b1598c62680484c5b2386b7b53024}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Fluid Mechanics}
+      \field{title}{Ice melting in salty water: layering and non-monotonic dependence on the mean salinity}
+      \field{volume}{969}
+      \field{year}{2023}
+      \field{pages}{R2}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1017/jfm.2023.582
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,20 @@
+[1] Config.pm:307> INFO - This is Biber 2.19
+[1] Config.pm:310> INFO - Logfile is 'LabReport.blg'
+[296] biber:340> INFO - === Wed Dec 25, 2024, 11:38:50
+[351] Biber.pm:419> INFO - Reading 'LabReport.bcf'
+[603] Biber.pm:979> INFO - Found 22 citekeys in bib section 0
+[654] Biber.pm:4419> INFO - Processing section 0
+[692] Biber.pm:4610> INFO - Looking for bibtex file 'references.bib' for section 0
+[701] bibtex.pm:1713> INFO - LaTeX decoding ...
+[822] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
+[1629] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1630] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1630] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'en-US'
+[1630] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
+[1737] bbl.pm:660> INFO - Writing 'LabReport.bbl' with encoding 'UTF-8'
+[1787] bbl.pm:763> INFO - Output to LabReport.bbl
+[1788] Biber.pm:131> WARN - legacy month field 'May' in entry 'eastAntarctica' is not an integer - this will probably not sort properly.
+[1788] Biber.pm:131> WARN - legacy month field 'Mar' in entry 'sponge' is not an integer - this will probably not sort properly.
+[1788] Biber.pm:131> WARN - legacy month field 'Oct' in entry 'env' is not an integer - this will probably not sort properly.
+[1788] Biber.pm:131> WARN - BibTeX subsystem: /tmp/biber_tmp_GRRd/33e59b5ca9ec342068223d604c3f8d55_7326.utf8, line 296, warning: 224 characters of junk seen at toplevel
+[1788] Biber.pm:133> INFO - WARNINGS: 4

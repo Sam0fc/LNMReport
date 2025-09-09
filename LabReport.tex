@@ -1,0 +1,277 @@
+\documentclass[11pt]{article}
+
+% Utility Packages 
+\usepackage[immediate]{silence}
+
+% Font Packages
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\WarningFilter[temp]{latex}{Command}
+\usepackage{sectsty} %sectsty is stupid and doesn't like something about my config
+\DeactivateWarningFilters[temp]
+\usepackage{newpxtext, newpxmath}
+\usepackage[semibold]{sourcesanspro}
+\allsectionsfont{\sffamily}
+
+% Page Setup Packages
+\usepackage[a4paper, margin=0.8in]{geometry}
+\usepackage{fancyhdr}
+\usepackage{float}
+\usepackage[margin=1cm]{caption}
+\emergencystretch=1em
+\usepackage{multicol}
+
+% Maths & Symbols Packages
+\usepackage{amsmath} \allowdisplaybreaks[1]
+\usepackage{textcomp, gensymb}
+\usepackage{cancel}
+
+% Science Packages
+\usepackage{siunitx}
+\usepackage{csvsimple}
+
+% Graphics Packages
+\usepackage{graphicx}
+\definecolor{QCES}{HTML}{334155}
+\definecolor{Accent}{HTML}{5842FF}
+
+
+% Bibliography Packages 
+\usepackage[style=authoryear]{biblatex}
+\addbibresource{references.bib}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, allcolors=Accent}
+
+
+\DeclareFieldFormat{citehyperref}{%
+  \DeclareFieldAlias{bibhyperref}{noformat}% Avoid nested links
+  \bibhyperref{#1}}
+
+\DeclareFieldFormat{textcitehyperref}{%
+  \DeclareFieldAlias{bibhyperref}{noformat}% Avoid nested links
+  \bibhyperref{%
+    #1%
+    \ifbool{cbx:parens}
+      {\bibcloseparen\global\boolfalse{cbx:parens}}
+      {}}}
+
+\savebibmacro{cite}
+\savebibmacro{textcite}
+
+\renewbibmacro*{cite}{%
+  \printtext[citehyperref]{%
+    \restorebibmacro{cite}%
+    \usebibmacro{cite}}}
+
+\renewbibmacro*{textcite}{%
+  \ifboolexpr{
+    ( not test {\iffieldundef{prenote}} and
+      test {\ifnumequal{\value{citecount}}{1}} )
+    or
+    ( not test {\iffieldundef{postnote}} and
+      test {\ifnumequal{\value{citecount}}{\value{citetotal}}} )
+  }
+    {\DeclareFieldAlias{textcitehyperref}{noformat}}
+    {}%
+  \printtext[textcitehyperref]{%
+    \restorebibmacro{textcite}%
+    \usebibmacro{textcite}}}
+
+\begin{document}
+	\title{
+		\vspace{-0.5in}
+		QCES LNM Lab Report: \\ Ice Melt Induced Flow in a Stably Stratified Fluid \\ (Experiment D.3)}
+	\author{\textbf{Unique ID: 135826}}
+	\date{Due: 18/12/2024}
+	\maketitle{}
+	\setlength{\headheight}{14pt}
+	\pagestyle{fancy} \fancyhead[L]{Unique ID: 135826} \fancyhead[R]{LNM Lab Report}
+
+	\section{Introduction}
+	Anthropogenic climate change is very likely to be associated with current ice sheet melt and sea level rise, which will continue to increase associated risks for at least centuries to come \autocite{IPCC}. 
+	Ice sheet mass loss is driven by the sum of frontal ablation and climatic-basal balance, with frontal ablation in marine terminating glaciers being the dominant driver of loss in Greenland and both halves of Antarctica \autocite{greenlandAblate, eastAntarctica, antarcticPeninsula}.
+	Submarine melting provides a control on frontal ablation of marine terminating glaciers both directly and by affecting the rate of calving \autocite{frontMeltCalve, meltToCalve}.
+
+	\par Some work suggests that this melting has been historically underestimated \autocite{underestimate}.
+	The velocity of dissolution/melting is dependent on the salinity, which has further effects on the turbulence near the interface and the speed of melt \autocite{newExperiment}. Additionally, the profile of melting and the dynamics of flow are dependent on the stratification \autocite{modernSims}. 
+	\par The experiment conducted in this report reproduces the work of \cite{oldExperiment} by measuring at lab scales the melting of a vertically oriented ice block in a stable stratification. This experiment allows us to view a complex system of double-diffusive processes that have utility in the modeling and parametrisation of ice melting. 
+	%Ablation accounts for n\% of total ice sheet mass loss, and of that, n\% is frontal ablation, but this value is poorly constrained, especially in terms of the turbulent effect near the surface. Some simulations have been conducted (\cite{modernSims}; \cite{newExperiment}), which 
+	\subsection{Aims}
+	In this report, we aim to:
+	\begin{itemize}
+		\item Qualitatively observe the flow phenomena associated with ice melt in a stratified fluid.
+		\item Observe and parametrise the evolution of flow structures in the fluid.
+		\item Compare the experimental results with theoretical models.
+	\end{itemize}
+
+	\section{Theory}
+	Water's density varies with salinity, temperature, pressure and state. In terms of particle theory, this can be explained by added higher molar mass, higher or lower required volume of particle motion (for both temperature and pressure), and expanded volume due to the structure of H-bonds for state. Modeling this quantitatively, however, is significantly less straightforward.
+		\subsection{Density Variation of Water}
+			The current standard used to calculate the density of water is the Thermodynamic Equation of State for Seawater 2010 \autocite{TEOS10}. TEOS-10 uses a thermodynamic function known as the Gibbs function to constrain the properties of seawater. Taking the inverse of the pressure derivative of the Gibbs function returns the density. 
+			\par 
+			The Gibbs function is defined thermodynamically in \autoref{eq:gibbs} \autocite{gibbs}. 
+			\begin{align}
+				\label{eq:gibbs}
+				g &\equiv u + Pv - Ts \\ 
+				\text{where } \mathrm d u &= - P \mathrm{d} v + T \mathrm{d} S_A \\ 
+				\therefore \mathrm d g &= v \mathrm d P - s \mathrm d T + \mu \mathrm d S_A \\ 
+				\text{where } s(T,P) &= - \frac{\partial g}{\partial T} \bigg|_{P} \\
+				\text{and } \mu (S_A,T,P) &= \frac{\partial g}{\partial S_A} \bigg|_{T,P} 
+			\end{align}
+			Where: 
+			\begin{multicols}{2}
+			\begin{description}
+				\item $g = $ Gibbs function
+				\item $u = $ internal energy
+				\item $P = $ pressure
+				\item $v = $ specific volume
+				\item $T = $ temperature
+				\item $s = $ specific entropy
+				\item $S_A = $ absolute salinity
+				\item $\mu = $ chemical potential
+			\end{description}
+			\end{multicols}
+
+			The expression for density derived from this is approximated polynomially to avoid the computational difficulties of taking derivatives of the Gibbs function. TEOS-10 uses a 75-term polynomial approximation to compute this, which is nonlinear in both temperature and salinity, as well as having a pressure dependence \autocite{polynomial}.
+			\par By taking a linear approximation of the Gibbs function for small perturbations of the temperature and salinity, and a constant pressure, the change in specific volume can be approximated for small changes $\Delta$ in S and T as \autoref{eqappro}. The derivation shown gives $\alpha$ and $\beta$ to agree with \textcite{TEOS10} and the result agrees with the previous UNESCO model \autocite{labManual, linear}.
+			\begin{align}
+				\label{eqappro}
+				\text{From } (3): v + \Delta v &= \frac{\partial g}{\partial P} = v  -\frac{\partial s}{\partial P} \Delta T + \frac{\partial \mu}{\partial P} {\Delta S_A} \\ 
+				 \frac{v + \Delta v}{v} &= (1 + \alpha \Delta T - \beta {\Delta S_A}) \nonumber \\
+				  \frac{\Delta v}{v} &= +\alpha \Delta T - \beta {\Delta S_A} \nonumber \\ 
+					{\rho} &= \frac{1}{v} \\ 
+					\rho + \Delta \rho &\simeq \frac{1}{v} + \Delta v \times \frac{\mathrm d \rho}{\mathrm d v}  \\
+					\rho + \Delta \rho &= \rho - \rho \frac{\Delta v}{v} \nonumber \\
+				\rho + \Delta \rho &= \boxed{\rho (1 - \alpha \Delta T + \beta \Delta S)}
+			\end{align}
+
+			Where: 
+			\begin{description}
+				\item $\rho = $ density at reference temperature ($T$) and salinity ($S$)
+				\item $\Delta \rho = $ density difference with temperature and salinity perturbations ($\Delta T, \Delta S$)
+				\item $\alpha = $ thermal expansion coefficient ($\frac{\partial^2 g / \partial T \partial P}{\partial g /\partial P}$)
+				\item $\beta = $ salinity contraction coefficient ($\frac{\partial^2 g / \partial S \partial P}{\partial g /\partial P}$)
+			\end{description}
+			\label{sec:alpha}
+			The values of $\alpha$ and $\beta$ used for this experiment were the derivatives taken from \textcite{TEOS10}, at standard pressure $P=\qty{101325}{\pascal}, T=\qty{20}{\celsius}, S=\qty{0}{\text{PSU}}$, our reference density is, therefore, $\rho = \qty{998.2}{\kilo\gram\per\meter\cubed}$. The error between this approximation and \textcite{TEOS10} is shown in \autoref{fig:density}.
+			\begin{figure}[H]
+				\centering
+				\includegraphics[width=6in]{isopycnals.png}
+				\caption{Comparison of water density with exact model and local approximation. Background colour represents actual (TEOS) density. Errors in our linear approximation are insignificant within our domains.}
+				\label{fig:density}
+			\end{figure}
+
+			\subsection{Empirical Models for Layer Formation}
+			The vertical length scale of the layer formation has been modeled as \autoref{eq:layer} \autocite{labManual, oldExperiment}, which was supported by simulation \autocite{modernSims}.
+
+			\begin{align}
+				\label{eq:layer}
+  h=0.65 (\rho(T_w,S_{\infty}) - \rho(T_{\infty},S_{\infty}) ) / \frac{\mathrm d\rho}{\mathrm dz} \\ 
+	h = 0.65 (\rho \alpha \Delta T ) / \frac{\mathrm d\rho}{\mathrm dz}
+			\end{align}
+	\section{Method}
+
+		\begin{figure}[H]
+			\centering
+			\includegraphics[width=6in]{apparatus.png}
+			\caption{Layout of experimental setup with dimensions. Axis labels marked were directly measured.}
+			\label{fig:apparatus}
+		\end{figure}
+
+		\subsection{Stratification Setup}
+		The stratification was constructed using the fixed-drain, top-down, double-bucket method \autocite{labManual, fortuin, bioBuckets, realDubBuck}, with $\rho\simeq \qty{998.2}{\kilo\gram\per\meter\cubed}$ fresh and $\rho=\qty{1100}{\kilo\gram\per\meter\cubed}$ saline water as the two end-members. A sponge float was used to reduce turbulence and mixing of the less dense incoming fluid. \autocite{sponge}.
+
+		\begin{figure}[H]
+			\centering
+			\includegraphics[width=5in]{double_bucket.png}
+			\caption{Schematic of the double-bucket method. Only one pump is required, on the right pipe, as gravity maintains the other pipe's flow. Colour reflects the density of the fluid.}
+			\label{fig:DoubleBucket}
+		\end{figure}
+
+		The salinity was measured at three points (free surface: $y = \qty{0}{\centi\meter}$, half-way depth: $ y = \qty{13.25}{\centi\meter}$, and bottom: $y=\qty{26.5}{\centi\meter}$), using a refractometer. The density gradient calculated from those measurements is plotted on \autoref{fig:apparatus}. 
+
+		\subsection{Measurements and Experimental Errors}
+		The ice block was dyed with blue food dye. Density was measured with a HANNA HI96801 digital refractometer. Shadowgraph \autocite{shadowgraph} and colour images were recorded using an iPhone 14 Pro at 30fps, and detailed measurements of this video were conducted by stabilising and performing pitch correction in DaVinci Resolve. Lab measurements used a metre stick with millimetre markings and a Samsung Galaxy Z Fold 3's stopwatch feature. Methylene blue dye was added at later times to visualise flow. 
+		The precision of those instruments is tabulated in \autoref{tab:errors}.
+
+		\begin{table}[H]
+			\centering
+			\begin{tabular}{c|ccc}
+				\textbf{Instrument} & \textbf{Error (Unit)} &\textbf{Typical Value (Unit)} & \textbf{Error (\%)}  \\
+				\hline
+				HI96801 Refractometer & $\pm 0.2 \textrm{ Brix}  $ & $12.4 \textrm{ Brix}$ & 16\%   \\
+				Video Length Measurements & $\pm 0.1 \textrm{ cm}$ & $22.5 \textrm{ cm}$ & 0.4\% \\ 
+				Video Time Measurements & $\pm 0.03 \textrm{ s}$ & $1200 \textrm{ s}$ & 0.0025\% \\
+				Metre Stick & $\pm 0.1 \textrm{ cm}$ &$ 22.5 \textrm{ cm}$ & $0.4\%  $ \\
+				Stopwatch & $\pm 0.01 \textrm{ s}$ & $1200 \textrm{ s}$ & 0.0008\% \\
+			\end{tabular}
+			\caption{Maximum error of instruments from the maximum of scale precision and reported instrument error (where applicable). Percent error is calculated using a mean value from the dataset in \autoref{dataset} \autocite{HANNA}.}
+			\label{tab:errors}
+		\end{table}
+
+	\section{Results}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=6in]{pictures.png}
+		\caption{Shadowgraph images of the ice block at different times. $t=0$ is the moment the ice block reaches its final position. Arrows are qualitatively related to flow speed.}
+		\label{fig:pictures}
+	\end{figure}
+	These results are largely based on shadowgraph lines and dye movement. The shadowgraph records density differences. 
+	 Note that the majority of dyed water is not melt, as the volume is many times that of the meltwater. Instead, the dye is diffusing with temperature, qualitiatively indicating the "affected" region of the tank. 
+
+	\subsection{Early Time}
+	As the block was inserted \autoref{fig:pictures} (A), the shadowgraph images showed two significant movement patterns. The first was the upwelling meltwater, which begins by forming a thin turbulent plume directly in front of the ice block. This meltwater has both a significantly lower temperature and salinity than the ambient water, and therefore rises quickly to the top of the tank. \par The second feature was the sinking of diffusively cooled ambient tank water. At early times, this was most noticeable underneath the ice block, but there was some downwelling directly by the meltwater plume as the turbulence generated mixing and heat diffusion, which acts much faster than saline diffusion.
+
+	\subsection{Structure Formation}
+	As the flow stabilises and the affected region becomes larger, two further effects become pronounced. The sinking, due to a negative temperature anomaly eventually becomes balanced by the density gradient from the ambient water drawn from the far-field tank, and sharp boundaries in salinity are formed. These then concentrate horizontal movement into "finger-like" structures as the sinking water must, by mass conservation, go outwards instead of crossing these isopycnals. This can be seen in the dyed water, as this has come into close contact with the ice block.	Furthermore, this outwards flow induces an intake of water from the positive x direction, setting up convective cells. These have a vertical length scale measured with a mean of $\qty{1.28}{\centi\meter} \pm 0.13$.
+	\par Noteably these sharp shadowgraph boundaries curve upwards, due to warming of the water as it moves outwards. This in turn makes it less dense, and so it moves upwards in the stratification in maintaining neutral buoyancy. 
+
+	\subsection{Structure Evolution}
+	The "finger" density boundary structures diffuse outwards with a rate shown in \autoref{fig:evolution}. 
+	\par Stable flow in this regime was shown in the movement of methylene blue streaks in \autoref{fig:pictures} (C). As time progresses, the diffusion of salt means the curve in the salinity boundaries weakens. \autoref{fig:pictures} (D).
+	\par At late times, you can see the meltwater layer as thick, heavily dyed and lying on top of the original stratification, due to its near zero salinity. It also is clear that the thin turbulent layer by the ice surface is continually supplied and flows upward, as this is how the melt reaches the surface. 
+
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=5in]{evolution.png}
+		\caption{Mean length of the finger structures. Measurements taken in the lab were supplemented by data from the recorded video.}
+		\label{fig:evolution}
+	\end{figure}
+
+	\section{Discussion}
+		\subsection{Overall Fluid Motion}
+		The overall motion of fluid in the tank can be summarised. The ice block is melting, creating a thin plume of rising meltwater with low density thanks to its near zero salinity. The mixing of this cold melt and conduction from the ice causes cooling of several parcels in the stratification which fall until they re-establish neutral buoyancy, forming boundaries of flow. This movement draws in far-field water, inducing horizontal flow all the way across the tank. The outward flow along these boundaries entrains pollutants (dye) from the ice. These boundaries curve upwards as temperature diffusion lowers the water along the boundary's density. \par 
+		These finger structures diffuse forward with time according to a diffusivity of $\qty{0.18}{\meter\squared\per\second}$ and their structures stabilise with time. Eventually the curving boundaries become more flat thanks to the diffusion of salt. 
+			\subsection{Comparison with Theory}
+		\subsubsection{Vertical Scale}
+		The length scale of the finger structures is calculated according to \autoref{eq:layer}, using the mean density and temperature difference at $t=0$, (i.e. $\Delta T = \qty{20}{\celsius}$), as well as $\alpha$ from \autoref{sec:alpha}. This gives us a scale of $h_{\mathrm{theory}} = \qty{1.38}{\centi\meter}$. This is within $2\sigma$ of our measured mean of $\qty{1.20}{\centi\meter}\pm0.13$, and our measured mean increases with time, probably as the experiment did not have enough time to reach the steady state that is predicted in \autocite{oldExperiment,modernSims}. \par 
+	The vertical scale does vary with time, but this variation is not well predicted by our assumptions which are all constant. The vertical depth of the whole tank and therefore the density gradient does actually change across the experiment due to the injection of meltwater, which may explain some of this variation, but the temperature gradient decreases, which I would expect to dominate and lower the scale with time. If we were to reconstruct the equation from \textcite{oldExperiment}, we would produce a constant $c=0.57\pm0.06$, which is again within $2\sigma$ of the previous value of 0.65. \par The increasing residuals should be further investigated. 
+
+		\subsubsection{Horizontal Speed}
+		Molecular diffusion of heat should dominate the horizontal speed of the finger structures. The timescale for heat diffusion is shown in \autoref{eq:heat}. This is much larger for $\qty{10}{\centi\meter}$ than the measured time, which is due to the effects of turbulent and convective mixing effects. Molecular diffusion of salt is even slower than this. The timescale is almost right for the first centimetre; at early times, diffusion dominates, whereas mixing structures then become more important. 
+		\par 
+		A better estimate might come from an estimate of the volume within 1cm of the ice block multiplied by the diffusive timescale to get an estimate for the flow generated by cooling that volume. Our measurements of the time scale do scale roughly as length squared, so an eddy diffusive model may be accurate. From our data, a diffusivity of 0.18 seems to fit reasonably well as in \autoref{fig:evolution}. 
+		\begin{align}
+			\label{eq:heat}
+			\tau = \frac{h^2}{\kappa} = \frac{(\qty{10}{\centi\meter})^2}{\qty{1.43e-7}{\meter\squared\per\second}} = \qty{19}{\hour}
+		\end{align}
+
+		\subsection{Effects in the Environment}
+		The results suggesting that eddy diffusivity are important further imply that turbulent mixing is dominant process for the transfer of heat to the ice from the ocean. This means that understanding the turbulence in submarine glacial termination environments will allow us to understand how fast the circulation driven will respond, and how that circulation will change given a changing stratification, temperature gradient or geometry. Some work suggests that atmospheric warming will affect the submarine melting through the behaviour of plumes \autocite{env}.
+
+
+	\section{Conclusion}
+	The overall motion of the fluid is dominated by two processes, a thin turbulent layer of upwelling meltwater, and the concentration of density boundaries by the balance of cooling and stratification into "finger" structures, which curve upwards due to temperature diffusion. These structures advect horizontally with an eddy diffusive timescale with $\kappa=\qty{0.18}{\meter\squared\per\second}$.  We measured their characteristic vertical length scale of $h=\qty{1.20}{\centi\meter}\pm0.13$, and calculated a constant for \ref{eq:layer} of $c=0.57\pm0.06$, and found reasonable agreement with previous work. \autocite{oldExperiment,newExperiment,modernSims}.
+	\subsection{Future Work}
+	It would be interesting to repeat this trial with more measurements of temperature and a more detailed measurement of the stratification as it varies with time, so we could determine why our length scale is time variant. Additionally, a taller piece of ice and a wider tank would allow us to avoid boundary effects. 
+	\printbibliography
+		%TC:ignore
+		\appendix
+		\section*{Appendices}
+		\section{Data}
+		All lengths are in centimetres, times in minutes. nstrat and lstrat are the number and vertical length of all the stratification layers.\\
+		Lab Measurements, Video Measurements:\\
+		\csvautotabular{labLengths.csv},
+		\csvautotabular{videoTimes.csv}
+		\label{dataset}
+%TC:endignore
+\end{document}
